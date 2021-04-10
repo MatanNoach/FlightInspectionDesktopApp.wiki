@@ -1,5 +1,6 @@
 # Model 
 ## FGModelImp.cs
+Responsible for the communication with the FlightGear app. Opens a socket with correct settings 
 # View-Model 
 ## FGViewModel.cs
 # View 
