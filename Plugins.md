@@ -6,6 +6,7 @@
 ## Model ​
 ### LinearRegressionDetector.cs
 ## UML
+![](https://github.com/MatanNoach/FlightInspectionDesktopApp/blob/noamb/LinearRegressionDLLuml.png)
 # MinCircleDLL
 ## View
 ## View-Model
