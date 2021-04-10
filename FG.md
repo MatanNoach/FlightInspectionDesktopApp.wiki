@@ -1,10 +1,3 @@
-# Model 
-## FGModelImp.cs
-Responsible for the communication with the FlightGear app. 
-
-By 
-# View-Model 
-## FGViewModel.cs
 # View 
 ## MainWindow.xaml 
 The MainWindow is responsible for receiving and validating files from the user, and initializing FlightGear and the InspectorWindow.
@@ -15,6 +8,23 @@ Then, it loads the InspectorWindow, and invokes a method to start FlightGear thr
 
 ![](https://github.com/MatanNoach/FlightInspectionDesktopApp/blob/noamb/MainWindow.png)
 ## InspectorWindow.xaml
+InspectorWindow presents all controls (or: "views") of the components of the product. Further information regarding each UserControl can be found in the View section of each component.
+
+When the user chooses to close the window, it invokes a disconnect() request through FGViewModel to close connections with FlightGear.
+# View-Model 
+## FGViewModel.cs
+Sends file paths which were received from MainWindow.xaml to FGModelImp.cs in order to start up FlightGear and set a connection between the inspector and the program.
+
+If the user chooses to close the InspectorWindow, it sends FGModelImp.cs a request to disconnect.
+# Model 
+## FGModelImp.cs
+Responsible for the communication with the FlightGear app. 
+
+After receiving necessary information from FGViewModel, it starts up FlightGear using certain settings.
+Then, connects to FlightGear using a telnetClient, which opens a socket with FlightGear. It waits for a signal from the telnetClient, telling when the scenery was loaded, indicating the aircraft is ready to receive flight data.
+It then starts to sent flight data to FlightGear in the selected PlaySpeed, and saves parsed data in designated properties of different components.
+
+When it gets a disconnect request from FGViewModel, it stops sending data to FlightGear, and invokes socket closure through the telnetClient. It then kills the FlightGear process.
 
 # UML
 ![](https://github.com/MatanNoach/FlightInspectionDesktopApp/blob/noamb/FGuml1.png)
