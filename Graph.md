@@ -9,7 +9,7 @@ The code-behind is responsible for drawing the axes of the graphs, and constantl
 ![](https://github.com/MatanNoach/FlightInspectionDesktopApp/blob/noamb/Graph.png)
 # View-Model
 ## GraphViewModel.cs
-Stores relevant properties which Graph.xaml is bound to. It connects Graph.xaml and GraphModel, and updates Graph.xaml by implementing the INotifyPropertyChanged interface and notifying when properties change.  
+Stores relevant properties which Graph.xaml is bound to and acts as the DataContext of Graph.xaml. It connects Graph.xaml and GraphModel, and updates Graph.xaml by implementing the INotifyPropertyChanged interface and notifying when properties change.  
 # Model
 ## GraphModel.cs
 Performs all necessary calculations for fetching data and fitting all lines and points to the existing dimensions. it sends the information to Graph.xaml through GraphViewModel and informs it regarding any update of property by implementing the INotifyPropertyChanged interface.
