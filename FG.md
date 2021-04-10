@@ -6,4 +6,4 @@
 ## MainWindow.xaml & InspectorWindow.xaml
 Please refer to [Project's Windows page](https://github.com/MatanNoach/FlightInspectionDesktopApp/wiki/Project's-Windows).
 # UML
-![](https://github.com/MatanNoach/FlightInspectionDesktopApp/blob/noamb/FGuml.png)
+![](https://github.com/MatanNoach/FlightInspectionDesktopApp/blob/noamb/FGuml1.png)
