@@ -9,8 +9,11 @@
 ![](https://github.com/MatanNoach/FlightInspectionDesktopApp/blob/noamb/LinearRegressionDLLuml.png)
 # MinCircleDLL
 ## View
+### MinCircleGraph.xaml
 ## View-Model
+### MinCircleViewModel
 ## Model ​
+### MinCircleDetector.cs
 ## UML
 ![](https://github.com/MatanNoach/FlightInspectionDesktopApp/blob/noamb/MinCircleuml.png)
 # Future DLLs
