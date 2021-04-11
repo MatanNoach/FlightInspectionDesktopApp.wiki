@@ -11,7 +11,7 @@
 ## View
 ### MinCircleGraph.xaml
 ## View-Model
-### MinCircleViewModel
+### MinCircleViewModel.cs
 ## Model ​
 ### MinCircleDetector.cs
 ## UML
