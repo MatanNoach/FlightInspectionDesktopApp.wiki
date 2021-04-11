@@ -1,6 +1,9 @@
 # Metadata
 ## View 
-### Metadata.xaml 
+### Compass.xaml 
+### Pitch.xaml
+### Roll.xaml
+### Yaw.xaml
 ## View-Model 
 ### MetadataViewModel.cs 
 ## Model 
