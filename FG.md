@@ -11,6 +11,8 @@ Then, it loads the InspectorWindow, and invokes a method to start FlightGear thr
 InspectorWindow presents all controls (or: "views") of the components of the product. Further information regarding each UserControl can be found in the View section of each component.
 
 When the user chooses to close the window, it invokes a disconnect() request through FGViewModel to close connections with FlightGear.
+
+`add ps`
 # View-Model 
 ## FGViewModel.cs
 Sends file paths which were received from MainWindow.xaml to FGModelImp.cs in order to start up FlightGear and set a connection between the inspector and the program.
