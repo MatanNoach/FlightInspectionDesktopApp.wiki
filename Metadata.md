@@ -1,19 +1,19 @@
 # Metadata
 ## View 
 ### Compass.xaml 
-Compass is bound to the Heading property of MetadataViewModel, so the needle shows the flying direction at all time.
+Compass is bound to the VMHeading property of MetadataViewModel, so the needle shows the flying direction at all time.
 
 `add ps`
 ### Pitch.xaml
-Pitch is bound to MetadataViewModel's Pitch & Roll properties and displays the earth-skies ratio accordingly.
+Pitch is bound to MetadataViewModel's VMPitch & VMRoll properties and displays the earth-skies ratio accordingly.
 
 ![](https://github.com/MatanNoach/FlightInspectionDesktopApp/blob/noamb/pitch.png)
 ### Roll.xaml
-Roll is bound to the Roll property of MetadataViewModel and shifts the aircraft around accordingly.
+Roll is bound to the VMRoll property of MetadataViewModel and shifts the aircraft around accordingly.
 
 `add ps`
 ### Yaw.xaml
-Yaw is bound to the SideSlip property of MetadataViewModel and rotates the aircraft around accordingly.
+Yaw is bound to the VMSideSlip property of MetadataViewModel and rotates the aircraft around accordingly.
 
 `add ps`
 ## View-Model 
