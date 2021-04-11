@@ -21,6 +21,7 @@ Yaw is bound to the SideSlip property of MetadataViewModel and rotates the aircr
 Acts as the DataContext of all of these Controls and keeps updating them by implementing the INotifyPropertyChanged interface.
 ## Model 
 ### MetadataModel.cs 
+Implements a Singleton design pattern as it is created once and the same instance of the class is used for receiving data and setting properties in DataModel and connecting to the view via MetadataViewModel. It informs in case its properties change by implementing the INotifyPropertyChanged interface.
 # Altimeter
 ## View 
 ### Altimeter.xaml 
