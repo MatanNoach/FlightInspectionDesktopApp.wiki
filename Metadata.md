@@ -25,11 +25,14 @@ Implements a Singleton design pattern as it is created once and the same instanc
 # Altimeter
 ## View 
 ### Altimeter.xaml 
+The slider's movement of the Altimeter is bound to the VMAltimeter property of MetadataViewModel.
 ![](https://github.com/MatanNoach/FlightInspectionDesktopApp/blob/noamb/Altimeter.png)
 ## View-Model 
 ### AltimeterViewModel.cs 
+Acts as the DataContext of Altimeter.xaml and notifies whenever a property change by implementing the INotifyPropertyChanged interface. It Connects between Altimeter.xaml and AltimeterModel.
 ## Model 
 ### AltimeterModel.cs
+Implements a Singleton design pattern as it is created once and the same instance of the class is used for receiving data and setting properties in DataModel and connecting to the view via AltimeterViewModel. It informs in case its property change by implementing the INotifyPropertyChanged interface.
 # Speedometer
 ## View 
 ### Speedometer.xaml
