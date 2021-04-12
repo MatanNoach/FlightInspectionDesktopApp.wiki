@@ -26,6 +26,7 @@ Implements a Singleton design pattern as it is created once and the same instanc
 ## View 
 ### Altimeter.xaml 
 The slider's movement of the Altimeter is bound to the VMAltimeter property of MetadataViewModel.
+
 ![](https://github.com/MatanNoach/FlightInspectionDesktopApp/blob/noamb/Altimeter.png)
 ## View-Model 
 ### AltimeterViewModel.cs 
