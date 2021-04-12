@@ -16,7 +16,7 @@ The Slider uses databinding with VMCurrentLineIndex to control the viewing time.
 
 The time is presented with a label and uses databinding with VMCurrTime property.
 
-![](https://github.com/MatanNoach/FlightInspectionDesktopApp/blob/noamb/Player.png)
+![](https://github.com/MatanNoach/FlightInspectionDesktopApp/blob/noamb/Player1.png)
 # View-Model
 ## PlayerViewModel.cs
 
