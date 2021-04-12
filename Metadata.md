@@ -37,10 +37,17 @@ Implements a Singleton design pattern as it is created once and the same instanc
 # Speedometer
 ## View 
 ### Speedometer.xaml
+Speedometer is bound to the VMAirSpeed property of MetadataViewModel, so the speedometer shows the speed value at all time.
+
+The speedometer's movement is related to the VMSpeedometerAngle property of SpeedomterViewModel, which is calculated in SpeedometerModel.
+
 ![](https://github.com/MatanNoach/FlightInspectionDesktopApp/blob/noamb/Air-Speed.png)
 ## View-Model 
 ### SpeedometerViewModel.cs
+Acts as the DataContext of Speedometer.xaml and notifies whenever a property change by implementing the INotifyPropertyChanged interface. It Connects between Speedometer.xaml and SpeedometerModel.
+
 ## Model 
 ### SpeedometerModel.cs
+Implements a Singleton design pattern as it is created once and the same instance of the class is used for receiving data and setting properties in DataModel and connecting to the view via SpeedometerViewModel. It informs in case its properties change by implementing the INotifyPropertyChanged interface.
 # UML
 ![](https://github.com/MatanNoach/FlightInspectionDesktopApp/blob/noamb/Metadatauml.png)
