@@ -12,7 +12,7 @@ InspectorWindow presents all controls (or: "views") of the components of the pro
 
 When the user chooses to close the window, it invokes a disconnect() request through FGViewModel to close connections with FlightGear.
 
-`add ps`
+![](https://github.com/MatanNoach/FlightInspectionDesktopApp/blob/noamb/inspector.png)
 # View-Model 
 ## FGViewModel.cs
 Sends file paths which were received from MainWindow.xaml to FGModelImp.cs in order to start up FlightGear and set a connection between the inspector and the program.
