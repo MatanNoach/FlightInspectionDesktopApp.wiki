@@ -11,6 +11,7 @@ Then, it loads the LoadingWindow, and invokes a method to start FlightGear throu
 The LoadingWindow is showing a .gif of loading, while flightGear is loaded.
 After flightGear is up - it loads the InspectorWindow.
 
+![](https://github.com/MatanNoach/FlightInspectionDesktopApp/blob/noamb/loading.png)
 
 ## InspectorWindow.xaml
 InspectorWindow presents all controls (or: "views") of the components of the product. Further information regarding each UserControl can be found in the View section of each component.
